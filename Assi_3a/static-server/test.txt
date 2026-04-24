@@ -1,0 +1,9 @@
+Static Web Server Demo File
+
+This is a simple text file used for testing the Node.js static file server.
+
+Features demonstrated:
+- File listing
+- File reading
+- MIME type handling
+- URL-based file access

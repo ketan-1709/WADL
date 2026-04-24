@@ -1,0 +1,8 @@
+<nav class="navbar">
+  <div class="navbar-brand">User App</div>
+  <ul class="nav-links">
+    <li *ngIf="!userService.isLoggedIn()"><a routerLink="/login" routerLinkActive="active">Login</a></li>
+    <li *ngIf="!userService.isLoggedIn()"><a routerLink="/register" routerLinkActive="active">Register</a></li>
+    <li *ngIf="userService.isLoggedIn()"><a routerLink="/profile" routerLinkActive="active">Profile</a></li>
+  </ul>
+</nav>
